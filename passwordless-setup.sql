@@ -1,0 +1,12 @@
+-- Run after league-setup.sql. Self registration only for verified accounts.
+begin;
+create or replace function public.cfdn_join(p_username text,p_team text) returns void language plpgsql security definer set search_path=public as $$
+begin
+if auth.uid() is null or not exists(select 1 from auth.users where id=auth.uid() and email_confirmed_at is not null) then raise exception 'Verify your email first'; end if;
+if length(trim(p_username)) not between 2 and 40 then raise exception 'Enter a username of 2–40 characters'; end if;
+if p_team not in ('Air Force','Akron','Alabama','Appalachian State','Arizona','Arizona State','Arkansas','Arkansas State','Army','Auburn','BYU','Ball State','Baylor','Boise State','Boston College','Bowling Green','Buffalo','California','Central Michigan','Charlotte','Cincinnati','Clemson','Coastal Carolina','Colorado','Colorado State','Delaware','Duke','East Carolina','Eastern Michigan','FAU','FIU','Florida','Florida State','Fresno State','Georgia','Georgia Southern','Georgia State','Georgia Tech','Hawaii','Houston','Illinois','Indiana','Iowa','Iowa State','Jacksonville State','James Madison','Kansas','Kansas State','Kennesaw State','Kent State','Kentucky','LSU','Liberty','Louisiana','Louisiana Monroe','Louisiana Tech','Louisville','Marshall','Maryland','Memphis','Miami','Miami (Ohio)','Michigan','Michigan State','Middle Tennessee','Minnesota','Mississippi State','Missouri','Missouri State','NC State','Navy','Nebraska','Nevada','New Mexico','New Mexico State','North Carolina','North Dakota State','North Texas','Northern Illinois','Northwestern','Notre Dame','Ohio','Ohio State','Oklahoma','Oklahoma State','Old Dominion','Ole Miss','Oregon','Oregon State','Penn State','Pittsburgh','Purdue','Rice','Rutgers','SMU','Sacramento State','Sam Houston','San Diego State','San Jose State','South Alabama','South Carolina','Southern Miss','Stanford','Syracuse','TCU','Temple','Tennessee','Texas','Texas A&M','Texas State','Texas Tech','Toledo','Troy','Tulane','Tulsa','UAB','UCF','UCLA','UConn','UMass','UNLV','USC','USF','UTEP','UTSA','Utah','Utah State','Vanderbilt','Virginia','Virginia Tech','Wake Forest','Washington','Washington State','West Virginia','Western Kentucky','Western Michigan','Wisconsin','Wyoming') then raise exception 'Invalid school'; end if;
+insert into public.cfdn_members(user_id,username,team) values(auth.uid(),trim(p_username),p_team);
+end $$;
+revoke all on function public.cfdn_join(text,text) from public;
+grant execute on function public.cfdn_join(text,text) to authenticated;
+commit;
