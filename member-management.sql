@@ -1,0 +1,34 @@
+begin;
+alter table public.cfdn_members add column if not exists active boolean not null default true;
+create table if not exists public.cfdn_member_archive(user_id uuid primary key, username text not null, team text not null, career jsonb not null, removed_at timestamptz default now());
+create table if not exists public.cfdn_bans(email text primary key);
+alter table public.cfdn_member_archive enable row level security;
+alter table public.cfdn_bans enable row level security;
+revoke all on public.cfdn_member_archive,public.cfdn_bans from anon,authenticated;
+create or replace function public.cfdn_manage_members() returns jsonb language plpgsql security definer set search_path=public as $$begin if not public.cfdn_is_commissioner() then raise exception 'Not authorized'; end if; return coalesce((select jsonb_agg(to_jsonb(m)||jsonb_build_object('email',u.email)) from public.cfdn_members m join auth.users u on u.id=m.user_id),'[]'::jsonb);end$$;
+create or replace function public.cfdn_member_action(p_id uuid,p_action text,p_team text default null) returns void language plpgsql security definer set search_path=public as $$declare m public.cfdn_members;begin
+if not public.cfdn_is_commissioner() then raise exception 'Not authorized';end if;
+if exists(select 1 from public.cfdn_commissioners where user_id=p_id) then raise exception 'Cannot modify commissioner';end if;
+select * into m from public.cfdn_members where user_id=p_id for update;
+if not found then raise exception 'Member not found';end if;
+if p_action='suspend' then update public.cfdn_members set active=false where user_id=p_id;
+elsif p_action='restore' then update public.cfdn_members set active=true where user_id=p_id;delete from public.cfdn_bans where email=(select lower(email) from auth.users where id=p_id);
+elsif p_action='team' then if p_team is null or length(trim(p_team))=0 then raise exception 'School required';end if;update public.cfdn_members set team=p_team where user_id=p_id;
+elsif p_action in ('remove','ban') then
+insert into public.cfdn_member_archive(user_id,username,team,career) values(m.user_id,m.username,m.team,m.career) on conflict(user_id) do update set username=excluded.username,team=excluded.team,career=excluded.career,removed_at=now();
+if p_action='ban' then insert into public.cfdn_bans select lower(email) from auth.users where id=p_id on conflict do nothing;end if;
+update public.cfdn_members set active=false,team='Released · '||p_id::text where user_id=p_id;
+else raise exception 'Invalid action';end if;
+insert into public.cfdn_activity(actor,action) values(auth.uid(),p_action||' member '||p_id::text);
+end$$;
+revoke all on function public.cfdn_manage_members() from public;
+revoke all on function public.cfdn_member_action(uuid,text,text) from public;
+grant execute on function public.cfdn_manage_members(),public.cfdn_member_action(uuid,text,text) to authenticated;
+create or replace function public.cfdn_active_member() returns boolean language sql stable security definer set search_path=public as $$select exists(select 1 from public.cfdn_members m join auth.users u on u.id=m.user_id where m.user_id=auth.uid() and m.active and not exists(select 1 from public.cfdn_bans b where b.email=lower(u.email)))$$;
+revoke all on function public.cfdn_active_member() from public;
+grant execute on function public.cfdn_active_member() to authenticated;
+create policy active_submission_gate on public.cfdn_submissions as restrictive for insert to authenticated with check(public.cfdn_active_member());
+create policy active_evidence_gate on storage.objects as restrictive for insert to authenticated with check(bucket_id<>'cfdn-evidence' or public.cfdn_active_member());
+create or replace function public.cfdn_member_guard() returns trigger language plpgsql security definer set search_path=public as $$begin if exists(select 1 from auth.users u join public.cfdn_bans b on b.email=lower(u.email) where u.id=new.user_id) then raise exception 'Account banned';end if;return new;end$$;
+create trigger cfdn_member_guard before insert on public.cfdn_members for each row execute function public.cfdn_member_guard();
+commit;
