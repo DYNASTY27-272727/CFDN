@@ -1,0 +1,1252 @@
+{
+  "asOf": "2026-12-14",
+  "sources": {
+    "conference": "https://www.winsipedia.com/ranking/conference-championships",
+    "heisman": "https://www.winsipedia.com/ranking/heisman-winners",
+    "allAmerican": "https://www.winsipedia.com/ranking/all-americans"
+  },
+  "schools": {
+    "Oregon": {
+      "conference": 14,
+      "heisman": 1,
+      "allAmerican": 11,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Oregon State": {
+      "conference": 5,
+      "heisman": 1,
+      "allAmerican": 8,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Washington": {
+      "conference": 18,
+      "heisman": 0,
+      "allAmerican": 24,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Washington State": {
+      "conference": 4,
+      "heisman": 0,
+      "allAmerican": 8,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "USC": {
+      "conference": 37,
+      "heisman": 8,
+      "allAmerican": 86,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "UCLA": {
+      "conference": 17,
+      "heisman": 1,
+      "allAmerican": 42,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Stanford": {
+      "conference": 15,
+      "heisman": 1,
+      "allAmerican": 37,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "California": {
+      "conference": 14,
+      "heisman": 0,
+      "allAmerican": 31,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Fresno State": {
+      "conference": 29,
+      "heisman": 0,
+      "allAmerican": 1,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "San Diego State": {
+      "conference": 20,
+      "heisman": 0,
+      "allAmerican": 5,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "San Jose State": {
+      "conference": 17,
+      "heisman": 0,
+      "allAmerican": 1,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Hawaii": {
+      "conference": 4,
+      "heisman": 0,
+      "allAmerican": 1,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Sacramento State": {
+      "conference": 0,
+      "heisman": 0,
+      "allAmerican": 0,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Arizona": {
+      "conference": 6,
+      "heisman": 0,
+      "allAmerican": 17,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Arizona State": {
+      "conference": 18,
+      "heisman": 0,
+      "allAmerican": 18,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Boise State": {
+      "conference": 23,
+      "heisman": 0,
+      "allAmerican": 4,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "BYU": {
+      "conference": 23,
+      "heisman": 1,
+      "allAmerican": 14,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Utah": {
+      "conference": 28,
+      "heisman": 0,
+      "allAmerican": 13,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Utah State": {
+      "conference": 13,
+      "heisman": 0,
+      "allAmerican": 3,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Colorado": {
+      "conference": 26,
+      "heisman": 2,
+      "allAmerican": 33,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Colorado State": {
+      "conference": 15,
+      "heisman": 0,
+      "allAmerican": 5,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Air Force": {
+      "conference": 3,
+      "heisman": 0,
+      "allAmerican": 5,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Wyoming": {
+      "conference": 14,
+      "heisman": 0,
+      "allAmerican": 4,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Nevada": {
+      "conference": 14,
+      "heisman": 0,
+      "allAmerican": 0,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "UNLV": {
+      "conference": 1,
+      "heisman": 0,
+      "allAmerican": 1,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "New Mexico": {
+      "conference": 4,
+      "heisman": 0,
+      "allAmerican": 3,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Texas": {
+      "conference": 33,
+      "heisman": 2,
+      "allAmerican": 65,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Texas A&M": {
+      "conference": 18,
+      "heisman": 2,
+      "allAmerican": 36,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Texas Tech": {
+      "conference": 12,
+      "heisman": 0,
+      "allAmerican": 14,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Baylor": {
+      "conference": 9,
+      "heisman": 1,
+      "allAmerican": 18,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "TCU": {
+      "conference": 18,
+      "heisman": 1,
+      "allAmerican": 19,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "SMU": {
+      "conference": 12,
+      "heisman": 1,
+      "allAmerican": 16,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Oklahoma": {
+      "conference": 50,
+      "heisman": 7,
+      "allAmerican": 83,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Oklahoma State": {
+      "conference": 10,
+      "heisman": 1,
+      "allAmerican": 21,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Kansas": {
+      "conference": 5,
+      "heisman": 0,
+      "allAmerican": 5,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Kansas State": {
+      "conference": 4,
+      "heisman": 0,
+      "allAmerican": 15,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Nebraska": {
+      "conference": 46,
+      "heisman": 3,
+      "allAmerican": 54,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "North Dakota State": {
+      "conference": 0,
+      "heisman": 0,
+      "allAmerican": 0,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Iowa": {
+      "conference": 13,
+      "heisman": 1,
+      "allAmerican": 37,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Iowa State": {
+      "conference": 2,
+      "heisman": 0,
+      "allAmerican": 6,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Minnesota": {
+      "conference": 18,
+      "heisman": 1,
+      "allAmerican": 34,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Wisconsin": {
+      "conference": 14,
+      "heisman": 2,
+      "allAmerican": 32,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Illinois": {
+      "conference": 15,
+      "heisman": 0,
+      "allAmerican": 27,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Northwestern": {
+      "conference": 8,
+      "heisman": 0,
+      "allAmerican": 15,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Michigan": {
+      "conference": 45,
+      "heisman": 3,
+      "allAmerican": 89,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Michigan State": {
+      "conference": 9,
+      "heisman": 0,
+      "allAmerican": 33,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Ohio State": {
+      "conference": 39,
+      "heisman": 7,
+      "allAmerican": 99,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Notre Dame": {
+      "conference": 0,
+      "heisman": 7,
+      "allAmerican": 112,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Indiana": {
+      "conference": 3,
+      "heisman": 1,
+      "allAmerican": 9,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Purdue": {
+      "conference": 12,
+      "heisman": 0,
+      "allAmerican": 22,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Alabama": {
+      "conference": 34,
+      "heisman": 4,
+      "allAmerican": 87,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Auburn": {
+      "conference": 15,
+      "heisman": 3,
+      "allAmerican": 31,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Georgia": {
+      "conference": 18,
+      "heisman": 2,
+      "allAmerican": 42,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Georgia Tech": {
+      "conference": 15,
+      "heisman": 0,
+      "allAmerican": 22,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Florida": {
+      "conference": 8,
+      "heisman": 3,
+      "allAmerican": 34,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Florida State": {
+      "conference": 16,
+      "heisman": 3,
+      "allAmerican": 46,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Miami": {
+      "conference": 9,
+      "heisman": 2,
+      "allAmerican": 40,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "LSU": {
+      "conference": 16,
+      "heisman": 3,
+      "allAmerican": 43,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Ole Miss": {
+      "conference": 6,
+      "heisman": 0,
+      "allAmerican": 14,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Mississippi State": {
+      "conference": 1,
+      "heisman": 0,
+      "allAmerican": 3,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Tennessee": {
+      "conference": 16,
+      "heisman": 0,
+      "allAmerican": 41,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Vanderbilt": {
+      "conference": 13,
+      "heisman": 0,
+      "allAmerican": 8,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Kentucky": {
+      "conference": 2,
+      "heisman": 0,
+      "allAmerican": 14,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Louisville": {
+      "conference": 9,
+      "heisman": 1,
+      "allAmerican": 3,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Clemson": {
+      "conference": 28,
+      "heisman": 0,
+      "allAmerican": 31,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "South Carolina": {
+      "conference": 1,
+      "heisman": 1,
+      "allAmerican": 5,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "North Carolina": {
+      "conference": 10,
+      "heisman": 0,
+      "allAmerican": 15,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "NC State": {
+      "conference": 11,
+      "heisman": 0,
+      "allAmerican": 12,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Duke": {
+      "conference": 18,
+      "heisman": 0,
+      "allAmerican": 6,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Wake Forest": {
+      "conference": 2,
+      "heisman": 0,
+      "allAmerican": 4,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Virginia": {
+      "conference": 2,
+      "heisman": 0,
+      "allAmerican": 11,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Virginia Tech": {
+      "conference": 11,
+      "heisman": 0,
+      "allAmerican": 8,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "West Virginia": {
+      "conference": 15,
+      "heisman": 0,
+      "allAmerican": 14,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Appalachian State": {
+      "conference": 22,
+      "heisman": 0,
+      "allAmerican": 0,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "East Carolina": {
+      "conference": 7,
+      "heisman": 0,
+      "allAmerican": 3,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Charlotte": {
+      "conference": 0,
+      "heisman": 0,
+      "allAmerican": 0,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Coastal Carolina": {
+      "conference": 8,
+      "heisman": 0,
+      "allAmerican": 1,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "James Madison": {
+      "conference": 11,
+      "heisman": 0,
+      "allAmerican": 0,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Penn State": {
+      "conference": 4,
+      "heisman": 1,
+      "allAmerican": 45,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Pittsburgh": {
+      "conference": 3,
+      "heisman": 1,
+      "allAmerican": 55,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Syracuse": {
+      "conference": 5,
+      "heisman": 1,
+      "allAmerican": 20,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Boston College": {
+      "conference": 1,
+      "heisman": 1,
+      "allAmerican": 14,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Rutgers": {
+      "conference": 1,
+      "heisman": 0,
+      "allAmerican": 4,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Maryland": {
+      "conference": 11,
+      "heisman": 0,
+      "allAmerican": 12,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Army": {
+      "conference": 1,
+      "heisman": 3,
+      "allAmerican": 37,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Navy": {
+      "conference": 0,
+      "heisman": 2,
+      "allAmerican": 24,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Temple": {
+      "conference": 2,
+      "heisman": 0,
+      "allAmerican": 3,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "UConn": {
+      "conference": 17,
+      "heisman": 0,
+      "allAmerican": 1,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "UMass": {
+      "conference": 21,
+      "heisman": 0,
+      "allAmerican": 1,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Buffalo": {
+      "conference": 1,
+      "heisman": 0,
+      "allAmerican": 1,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Delaware": {
+      "conference": 17,
+      "heisman": 0,
+      "allAmerican": 0,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Old Dominion": {
+      "conference": 0,
+      "heisman": 0,
+      "allAmerican": 0,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Akron": {
+      "conference": 1,
+      "heisman": 0,
+      "allAmerican": 1,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Ball State": {
+      "conference": 11,
+      "heisman": 0,
+      "allAmerican": 2,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Bowling Green": {
+      "conference": 17,
+      "heisman": 0,
+      "allAmerican": 1,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Central Michigan": {
+      "conference": 16,
+      "heisman": 0,
+      "allAmerican": 0,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Eastern Michigan": {
+      "conference": 9,
+      "heisman": 0,
+      "allAmerican": 0,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Kent State": {
+      "conference": 1,
+      "heisman": 0,
+      "allAmerican": 1,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Miami (Ohio)": {
+      "conference": 24,
+      "heisman": 0,
+      "allAmerican": 1,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Ohio": {
+      "conference": 12,
+      "heisman": 0,
+      "allAmerican": 0,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Toledo": {
+      "conference": 14,
+      "heisman": 0,
+      "allAmerican": 2,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Western Michigan": {
+      "conference": 4,
+      "heisman": 0,
+      "allAmerican": 2,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Northern Illinois": {
+      "conference": 14,
+      "heisman": 0,
+      "allAmerican": 2,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Cincinnati": {
+      "conference": 16,
+      "heisman": 0,
+      "allAmerican": 5,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Arkansas": {
+      "conference": 13,
+      "heisman": 0,
+      "allAmerican": 25,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Arkansas State": {
+      "conference": 12,
+      "heisman": 0,
+      "allAmerican": 0,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Missouri": {
+      "conference": 15,
+      "heisman": 0,
+      "allAmerican": 15,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Missouri State": {
+      "conference": 10,
+      "heisman": 0,
+      "allAmerican": 0,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Memphis": {
+      "conference": 8,
+      "heisman": 0,
+      "allAmerican": 4,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Middle Tennessee": {
+      "conference": 13,
+      "heisman": 0,
+      "allAmerican": 0,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Western Kentucky": {
+      "conference": 12,
+      "heisman": 0,
+      "allAmerican": 1,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Marshall": {
+      "conference": 14,
+      "heisman": 0,
+      "allAmerican": 3,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Liberty": {
+      "conference": 9,
+      "heisman": 0,
+      "allAmerican": 0,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Georgia State": {
+      "conference": 0,
+      "heisman": 0,
+      "allAmerican": 0,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Georgia Southern": {
+      "conference": 11,
+      "heisman": 0,
+      "allAmerican": 0,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Kennesaw State": {
+      "conference": 4,
+      "heisman": 0,
+      "allAmerican": 0,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Jacksonville State": {
+      "conference": 26,
+      "heisman": 0,
+      "allAmerican": 0,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Troy": {
+      "conference": 23,
+      "heisman": 0,
+      "allAmerican": 0,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "UAB": {
+      "conference": 2,
+      "heisman": 0,
+      "allAmerican": 0,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "South Alabama": {
+      "conference": 0,
+      "heisman": 0,
+      "allAmerican": 0,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Southern Miss": {
+      "conference": 8,
+      "heisman": 0,
+      "allAmerican": 0,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Tulane": {
+      "conference": 11,
+      "heisman": 0,
+      "allAmerican": 5,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Houston": {
+      "conference": 11,
+      "heisman": 1,
+      "allAmerican": 10,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Rice": {
+      "conference": 8,
+      "heisman": 0,
+      "allAmerican": 6,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "North Texas": {
+      "conference": 25,
+      "heisman": 0,
+      "allAmerican": 1,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "UTSA": {
+      "conference": 2,
+      "heisman": 0,
+      "allAmerican": 0,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Texas State": {
+      "conference": 14,
+      "heisman": 0,
+      "allAmerican": 0,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Sam Houston": {
+      "conference": 16,
+      "heisman": 0,
+      "allAmerican": 3,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "UTEP": {
+      "conference": 2,
+      "heisman": 0,
+      "allAmerican": 1,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "New Mexico State": {
+      "conference": 4,
+      "heisman": 0,
+      "allAmerican": 0,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Tulsa": {
+      "conference": 35,
+      "heisman": 0,
+      "allAmerican": 3,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Louisiana": {
+      "conference": 9,
+      "heisman": 0,
+      "allAmerican": 5,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Louisiana Monroe": {
+      "conference": 5,
+      "heisman": 0,
+      "allAmerican": 0,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "Louisiana Tech": {
+      "conference": 25,
+      "heisman": 0,
+      "allAmerican": 3,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "UCF": {
+      "conference": 6,
+      "heisman": 0,
+      "allAmerican": 1,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "USF": {
+      "conference": 0,
+      "heisman": 0,
+      "allAmerican": 2,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "FAU": {
+      "conference": 3,
+      "heisman": 0,
+      "allAmerican": 1,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    },
+    "FIU": {
+      "conference": 1,
+      "heisman": 0,
+      "allAmerican": 0,
+      "national": null,
+      "bowl": null,
+      "allConference": null,
+      "weekly": null
+    }
+  }
+}
