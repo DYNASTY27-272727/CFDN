@@ -3,1250 +3,2218 @@
   "sources": {
     "conference": "https://www.winsipedia.com/ranking/conference-championships",
     "heisman": "https://www.winsipedia.com/ranking/heisman-winners",
-    "allAmerican": "https://www.winsipedia.com/ranking/all-americans"
+    "allAmerican": "https://www.winsipedia.com/ranking/all-americans",
+    "national": "https://www.winsipedia.com/ranking/claimed-national-championships",
+    "bowl": "https://www.winsipedia.com/ranking/bowl-record"
   },
   "schools": {
     "Oregon": {
       "conference": 14,
       "heisman": 1,
       "allAmerican": 11,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 19,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Oregon State": {
       "conference": 5,
       "heisman": 1,
       "allAmerican": 8,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 10,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Washington": {
       "conference": 18,
       "heisman": 0,
       "allAmerican": 24,
-      "national": null,
-      "bowl": null,
+      "national": 2,
+      "bowl": 21,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Washington State": {
       "conference": 4,
       "heisman": 0,
       "allAmerican": 8,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 9,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "USC": {
       "conference": 37,
       "heisman": 8,
       "allAmerican": 86,
-      "national": null,
-      "bowl": null,
+      "national": 11,
+      "bowl": 36,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "UCLA": {
       "conference": 17,
       "heisman": 1,
       "allAmerican": 42,
-      "national": null,
-      "bowl": null,
+      "national": 1,
+      "bowl": 17,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Stanford": {
       "conference": 15,
       "heisman": 1,
       "allAmerican": 37,
-      "national": null,
-      "bowl": null,
+      "national": 2,
+      "bowl": 15,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "California": {
       "conference": 14,
       "heisman": 0,
       "allAmerican": 31,
-      "national": null,
-      "bowl": null,
+      "national": 5,
+      "bowl": 12,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Fresno State": {
       "conference": 29,
       "heisman": 0,
       "allAmerican": 1,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 17,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "San Diego State": {
       "conference": 20,
       "heisman": 0,
       "allAmerican": 5,
-      "national": null,
-      "bowl": null,
+      "national": 3,
+      "bowl": 7,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "San Jose State": {
       "conference": 17,
       "heisman": 0,
       "allAmerican": 1,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 7,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Hawaii": {
       "conference": 4,
       "heisman": 0,
       "allAmerican": 1,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 10,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Sacramento State": {
       "conference": 0,
       "heisman": 0,
       "allAmerican": 0,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 0,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Arizona": {
       "conference": 6,
       "heisman": 0,
       "allAmerican": 17,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 10,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Arizona State": {
       "conference": 18,
       "heisman": 0,
       "allAmerican": 18,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 15,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Boise State": {
       "conference": 23,
       "heisman": 0,
       "allAmerican": 4,
-      "national": null,
-      "bowl": null,
+      "national": 1,
+      "bowl": 13,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "BYU": {
       "conference": 23,
       "heisman": 1,
       "allAmerican": 14,
-      "national": null,
-      "bowl": null,
+      "national": 1,
+      "bowl": 19,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Utah": {
       "conference": 28,
       "heisman": 0,
       "allAmerican": 13,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 18,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Utah State": {
       "conference": 13,
       "heisman": 0,
       "allAmerican": 3,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 6,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Colorado": {
       "conference": 26,
       "heisman": 2,
       "allAmerican": 33,
-      "national": null,
-      "bowl": null,
+      "national": 1,
+      "bowl": 12,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Colorado State": {
       "conference": 15,
       "heisman": 0,
       "allAmerican": 5,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 6,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Air Force": {
       "conference": 3,
       "heisman": 0,
       "allAmerican": 5,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 16,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Wyoming": {
       "conference": 14,
       "heisman": 0,
       "allAmerican": 4,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 10,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Nevada": {
       "conference": 14,
       "heisman": 0,
       "allAmerican": 0,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 7,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "UNLV": {
       "conference": 1,
       "heisman": 0,
       "allAmerican": 1,
-      "national": null,
+      "national": 0,
       "bowl": null,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "pending",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "New Mexico": {
       "conference": 4,
       "heisman": 0,
       "allAmerican": 3,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 4,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Texas": {
       "conference": 33,
       "heisman": 2,
       "allAmerican": 65,
-      "national": null,
-      "bowl": null,
+      "national": 4,
+      "bowl": 34,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Texas A&M": {
       "conference": 18,
       "heisman": 2,
       "allAmerican": 36,
-      "national": null,
-      "bowl": null,
+      "national": 3,
+      "bowl": 20,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Texas Tech": {
       "conference": 12,
       "heisman": 0,
       "allAmerican": 14,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 17,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Baylor": {
       "conference": 9,
       "heisman": 1,
       "allAmerican": 18,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 14,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "TCU": {
       "conference": 18,
       "heisman": 1,
       "allAmerican": 19,
-      "national": null,
-      "bowl": null,
+      "national": 2,
+      "bowl": 20,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "SMU": {
       "conference": 12,
       "heisman": 1,
       "allAmerican": 16,
-      "national": null,
-      "bowl": null,
+      "national": 3,
+      "bowl": 8,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Oklahoma": {
       "conference": 50,
       "heisman": 7,
       "allAmerican": 83,
-      "national": null,
-      "bowl": null,
+      "national": 7,
+      "bowl": 31,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Oklahoma State": {
       "conference": 10,
       "heisman": 1,
       "allAmerican": 21,
-      "national": null,
-      "bowl": null,
+      "national": 1,
+      "bowl": 22,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Kansas": {
       "conference": 5,
       "heisman": 0,
       "allAmerican": 5,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 7,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Kansas State": {
       "conference": 4,
       "heisman": 0,
       "allAmerican": 15,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 12,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Nebraska": {
       "conference": 46,
       "heisman": 3,
       "allAmerican": 54,
-      "national": null,
-      "bowl": null,
+      "national": 5,
+      "bowl": 27,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "North Dakota State": {
       "conference": 0,
       "heisman": 0,
       "allAmerican": 0,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 0,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Iowa": {
       "conference": 13,
       "heisman": 1,
       "allAmerican": 37,
-      "national": null,
-      "bowl": null,
+      "national": 5,
+      "bowl": 19,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Iowa State": {
       "conference": 2,
       "heisman": 0,
       "allAmerican": 6,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 6,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Minnesota": {
       "conference": 18,
       "heisman": 1,
       "allAmerican": 34,
-      "national": null,
-      "bowl": null,
+      "national": 7,
+      "bowl": 14,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Wisconsin": {
       "conference": 14,
       "heisman": 2,
       "allAmerican": 32,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 19,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Illinois": {
       "conference": 15,
       "heisman": 0,
       "allAmerican": 27,
-      "national": null,
-      "bowl": null,
+      "national": 5,
+      "bowl": 10,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Northwestern": {
       "conference": 8,
       "heisman": 0,
       "allAmerican": 15,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 8,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Michigan": {
       "conference": 45,
       "heisman": 3,
       "allAmerican": 89,
-      "national": null,
-      "bowl": null,
+      "national": 12,
+      "bowl": 24,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Michigan State": {
       "conference": 9,
       "heisman": 0,
       "allAmerican": 33,
-      "national": null,
-      "bowl": null,
+      "national": 6,
+      "bowl": 14,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Ohio State": {
       "conference": 39,
       "heisman": 7,
       "allAmerican": 99,
-      "national": null,
-      "bowl": null,
+      "national": 9,
+      "bowl": 30,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Notre Dame": {
       "conference": 0,
       "heisman": 7,
       "allAmerican": 112,
-      "national": null,
-      "bowl": null,
+      "national": 11,
+      "bowl": 23,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Indiana": {
       "conference": 3,
       "heisman": 1,
       "allAmerican": 9,
-      "national": null,
-      "bowl": null,
+      "national": 1,
+      "bowl": 6,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Purdue": {
       "conference": 12,
       "heisman": 0,
       "allAmerican": 22,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 11,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Alabama": {
       "conference": 34,
       "heisman": 4,
       "allAmerican": 87,
-      "national": null,
-      "bowl": null,
+      "national": 18,
+      "bowl": 46,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Auburn": {
       "conference": 15,
       "heisman": 3,
       "allAmerican": 31,
-      "national": null,
-      "bowl": null,
+      "national": 9,
+      "bowl": 24,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Georgia": {
       "conference": 18,
       "heisman": 2,
       "allAmerican": 42,
-      "national": null,
-      "bowl": null,
+      "national": 4,
+      "bowl": 38,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Georgia Tech": {
       "conference": 15,
       "heisman": 0,
       "allAmerican": 22,
-      "national": null,
-      "bowl": null,
+      "national": 4,
+      "bowl": 26,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Florida": {
       "conference": 8,
       "heisman": 3,
       "allAmerican": 34,
-      "national": null,
-      "bowl": null,
+      "national": 3,
+      "bowl": 26,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Florida State": {
       "conference": 16,
       "heisman": 3,
       "allAmerican": 46,
-      "national": null,
-      "bowl": null,
+      "national": 3,
+      "bowl": 29,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Miami": {
       "conference": 9,
       "heisman": 2,
       "allAmerican": 40,
-      "national": null,
-      "bowl": null,
+      "national": 5,
+      "bowl": 22,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "LSU": {
       "conference": 16,
       "heisman": 3,
       "allAmerican": 43,
-      "national": null,
-      "bowl": null,
+      "national": 4,
+      "bowl": 30,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Ole Miss": {
       "conference": 6,
       "heisman": 0,
       "allAmerican": 14,
-      "national": null,
-      "bowl": null,
+      "national": 3,
+      "bowl": 28,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Mississippi State": {
       "conference": 1,
       "heisman": 0,
       "allAmerican": 3,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 15,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Tennessee": {
       "conference": 16,
       "heisman": 0,
       "allAmerican": 41,
-      "national": null,
-      "bowl": null,
+      "national": 6,
+      "bowl": 30,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Vanderbilt": {
       "conference": 13,
       "heisman": 0,
       "allAmerican": 8,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 5,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Kentucky": {
       "conference": 2,
       "heisman": 0,
       "allAmerican": 14,
-      "national": null,
-      "bowl": null,
+      "national": 1,
+      "bowl": 11,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Louisville": {
       "conference": 9,
       "heisman": 1,
       "allAmerican": 3,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 14,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Clemson": {
       "conference": 28,
       "heisman": 0,
       "allAmerican": 31,
-      "national": null,
-      "bowl": null,
+      "national": 3,
+      "bowl": 27,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "South Carolina": {
       "conference": 1,
       "heisman": 1,
       "allAmerican": 5,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 10,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "North Carolina": {
       "conference": 10,
       "heisman": 0,
       "allAmerican": 15,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 15,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "NC State": {
       "conference": 11,
       "heisman": 0,
       "allAmerican": 12,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 18,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Duke": {
       "conference": 18,
       "heisman": 0,
       "allAmerican": 6,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 9,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Wake Forest": {
       "conference": 2,
       "heisman": 0,
       "allAmerican": 4,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 12,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Virginia": {
       "conference": 2,
       "heisman": 0,
       "allAmerican": 11,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 9,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Virginia Tech": {
       "conference": 11,
       "heisman": 0,
       "allAmerican": 8,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 14,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "West Virginia": {
       "conference": 15,
       "heisman": 0,
       "allAmerican": 14,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 17,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Appalachian State": {
       "conference": 22,
       "heisman": 0,
       "allAmerican": 0,
-      "national": null,
-      "bowl": null,
+      "national": 3,
+      "bowl": 8,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "East Carolina": {
       "conference": 7,
       "heisman": 0,
       "allAmerican": 3,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 11,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Charlotte": {
       "conference": 0,
       "heisman": 0,
       "allAmerican": 0,
-      "national": null,
+      "national": 0,
       "bowl": null,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "pending",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Coastal Carolina": {
       "conference": 8,
       "heisman": 0,
       "allAmerican": 1,
-      "national": null,
+      "national": 0,
       "bowl": null,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "pending",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "James Madison": {
       "conference": 11,
       "heisman": 0,
       "allAmerican": 0,
-      "national": null,
+      "national": 0,
       "bowl": null,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "pending",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Penn State": {
       "conference": 4,
       "heisman": 1,
       "allAmerican": 45,
-      "national": null,
-      "bowl": null,
+      "national": 2,
+      "bowl": 34,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Pittsburgh": {
       "conference": 3,
       "heisman": 1,
       "allAmerican": 55,
-      "national": null,
-      "bowl": null,
+      "national": 9,
+      "bowl": 15,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Syracuse": {
       "conference": 5,
       "heisman": 1,
       "allAmerican": 20,
-      "national": null,
-      "bowl": null,
+      "national": 1,
+      "bowl": 17,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Boston College": {
       "conference": 1,
       "heisman": 1,
       "allAmerican": 14,
-      "national": null,
-      "bowl": null,
+      "national": 1,
+      "bowl": 15,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Rutgers": {
       "conference": 1,
       "heisman": 0,
       "allAmerican": 4,
-      "national": null,
-      "bowl": null,
+      "national": 1,
+      "bowl": 7,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Maryland": {
       "conference": 11,
       "heisman": 0,
       "allAmerican": 12,
-      "national": null,
-      "bowl": null,
+      "national": 1,
+      "bowl": 14,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Army": {
       "conference": 1,
       "heisman": 3,
       "allAmerican": 37,
-      "national": null,
-      "bowl": null,
+      "national": 5,
+      "bowl": 9,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Navy": {
       "conference": 0,
       "heisman": 2,
       "allAmerican": 24,
-      "national": null,
-      "bowl": null,
+      "national": 1,
+      "bowl": 14,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Temple": {
       "conference": 2,
       "heisman": 0,
       "allAmerican": 3,
-      "national": null,
+      "national": 0,
       "bowl": null,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "pending",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "UConn": {
       "conference": 17,
       "heisman": 0,
       "allAmerican": 1,
-      "national": null,
+      "national": 0,
       "bowl": null,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "pending",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "UMass": {
       "conference": 21,
       "heisman": 0,
       "allAmerican": 1,
-      "national": null,
+      "national": 1,
       "bowl": null,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "pending",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Buffalo": {
       "conference": 1,
       "heisman": 0,
       "allAmerican": 1,
-      "national": null,
+      "national": 0,
       "bowl": null,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "pending",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Delaware": {
       "conference": 17,
       "heisman": 0,
       "allAmerican": 0,
-      "national": null,
+      "national": 6,
       "bowl": null,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "pending",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Old Dominion": {
       "conference": 0,
       "heisman": 0,
       "allAmerican": 0,
-      "national": null,
+      "national": 0,
       "bowl": null,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "pending",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Akron": {
       "conference": 1,
       "heisman": 0,
       "allAmerican": 1,
-      "national": null,
+      "national": 0,
       "bowl": null,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "pending",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Ball State": {
       "conference": 11,
       "heisman": 0,
       "allAmerican": 2,
-      "national": null,
+      "national": 0,
       "bowl": null,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "pending",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Bowling Green": {
       "conference": 17,
       "heisman": 0,
       "allAmerican": 1,
-      "national": null,
-      "bowl": null,
+      "national": 1,
+      "bowl": 5,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Central Michigan": {
       "conference": 16,
       "heisman": 0,
       "allAmerican": 0,
-      "national": null,
-      "bowl": null,
+      "national": 1,
+      "bowl": 5,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Eastern Michigan": {
       "conference": 9,
       "heisman": 0,
       "allAmerican": 0,
-      "national": null,
+      "national": 0,
       "bowl": null,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "pending",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Kent State": {
       "conference": 1,
       "heisman": 0,
       "allAmerican": 1,
-      "national": null,
+      "national": 0,
       "bowl": null,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "pending",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Miami (Ohio)": {
       "conference": 24,
       "heisman": 0,
       "allAmerican": 1,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 9,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Ohio": {
       "conference": 12,
       "heisman": 0,
       "allAmerican": 0,
-      "national": null,
-      "bowl": null,
+      "national": 1,
+      "bowl": 9,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Toledo": {
       "conference": 14,
       "heisman": 0,
       "allAmerican": 2,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 13,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Western Michigan": {
       "conference": 4,
       "heisman": 0,
       "allAmerican": 2,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 3,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Northern Illinois": {
       "conference": 14,
       "heisman": 0,
       "allAmerican": 2,
-      "national": null,
-      "bowl": null,
+      "national": 1,
+      "bowl": 6,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Cincinnati": {
       "conference": 16,
       "heisman": 0,
       "allAmerican": 5,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 9,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Arkansas": {
       "conference": 13,
       "heisman": 0,
       "allAmerican": 25,
-      "national": null,
-      "bowl": null,
+      "national": 1,
+      "bowl": 18,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Arkansas State": {
       "conference": 12,
       "heisman": 0,
       "allAmerican": 0,
-      "national": null,
-      "bowl": null,
+      "national": 1,
+      "bowl": 6,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Missouri": {
       "conference": 15,
       "heisman": 0,
       "allAmerican": 15,
-      "national": null,
-      "bowl": null,
+      "national": 1,
+      "bowl": 17,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Missouri State": {
       "conference": 10,
       "heisman": 0,
       "allAmerican": 0,
-      "national": null,
+      "national": 0,
       "bowl": null,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "pending",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Memphis": {
       "conference": 8,
       "heisman": 0,
       "allAmerican": 4,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 9,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Middle Tennessee": {
       "conference": 13,
       "heisman": 0,
       "allAmerican": 0,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 5,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Western Kentucky": {
       "conference": 12,
       "heisman": 0,
       "allAmerican": 1,
-      "national": null,
-      "bowl": null,
+      "national": 1,
+      "bowl": 9,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Marshall": {
       "conference": 14,
       "heisman": 0,
       "allAmerican": 3,
-      "national": null,
-      "bowl": null,
+      "national": 2,
+      "bowl": 13,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Liberty": {
       "conference": 9,
       "heisman": 0,
       "allAmerican": 0,
-      "national": null,
+      "national": 0,
       "bowl": null,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "pending",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Georgia State": {
       "conference": 0,
       "heisman": 0,
       "allAmerican": 0,
-      "national": null,
+      "national": 0,
       "bowl": null,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "pending",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Georgia Southern": {
       "conference": 11,
       "heisman": 0,
       "allAmerican": 0,
-      "national": null,
+      "national": 6,
       "bowl": null,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "pending",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Kennesaw State": {
       "conference": 4,
       "heisman": 0,
       "allAmerican": 0,
-      "national": null,
+      "national": 0,
       "bowl": null,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "pending",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Jacksonville State": {
       "conference": 26,
       "heisman": 0,
       "allAmerican": 0,
-      "national": null,
+      "national": 0,
       "bowl": null,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "pending",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Troy": {
       "conference": 23,
       "heisman": 0,
       "allAmerican": 0,
-      "national": null,
-      "bowl": null,
+      "national": 3,
+      "bowl": 6,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "UAB": {
       "conference": 2,
       "heisman": 0,
       "allAmerican": 0,
-      "national": null,
+      "national": 0,
       "bowl": null,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "pending",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "South Alabama": {
       "conference": 0,
       "heisman": 0,
       "allAmerican": 0,
-      "national": null,
+      "national": 0,
       "bowl": null,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "pending",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Southern Miss": {
       "conference": 8,
       "heisman": 0,
       "allAmerican": 0,
-      "national": null,
-      "bowl": null,
+      "national": 2,
+      "bowl": 13,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Tulane": {
       "conference": 11,
       "heisman": 0,
       "allAmerican": 5,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 7,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Houston": {
       "conference": 11,
       "heisman": 1,
       "allAmerican": 10,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 14,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Rice": {
       "conference": 8,
       "heisman": 0,
       "allAmerican": 6,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 7,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "North Texas": {
       "conference": 25,
       "heisman": 0,
       "allAmerican": 1,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 3,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "UTSA": {
       "conference": 2,
       "heisman": 0,
       "allAmerican": 0,
-      "national": null,
+      "national": 0,
       "bowl": null,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "pending",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Texas State": {
       "conference": 14,
       "heisman": 0,
       "allAmerican": 0,
-      "national": null,
+      "national": 2,
       "bowl": null,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "pending",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Sam Houston": {
       "conference": 16,
       "heisman": 0,
       "allAmerican": 3,
-      "national": null,
+      "national": 0,
       "bowl": null,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "pending",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "UTEP": {
       "conference": 2,
       "heisman": 0,
       "allAmerican": 1,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 4,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "New Mexico State": {
       "conference": 4,
       "heisman": 0,
       "allAmerican": 0,
-      "national": null,
+      "national": 0,
       "bowl": null,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "pending",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Tulsa": {
       "conference": 35,
       "heisman": 0,
       "allAmerican": 3,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 11,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Louisiana": {
       "conference": 9,
       "heisman": 0,
       "allAmerican": 5,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 7,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Louisiana Monroe": {
       "conference": 5,
       "heisman": 0,
       "allAmerican": 0,
-      "national": null,
+      "national": 1,
       "bowl": null,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "pending",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "Louisiana Tech": {
       "conference": 25,
       "heisman": 0,
       "allAmerican": 3,
-      "national": null,
-      "bowl": null,
+      "national": 2,
+      "bowl": 9,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "UCF": {
       "conference": 6,
       "heisman": 0,
       "allAmerican": 1,
-      "national": null,
-      "bowl": null,
+      "national": 1,
+      "bowl": 6,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "USF": {
       "conference": 0,
       "heisman": 0,
       "allAmerican": 2,
-      "national": null,
-      "bowl": null,
+      "national": 0,
+      "bowl": 8,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "source checked",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "FAU": {
       "conference": 3,
       "heisman": 0,
       "allAmerican": 1,
-      "national": null,
+      "national": 0,
       "bowl": null,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "pending",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     },
     "FIU": {
       "conference": 1,
       "heisman": 0,
       "allAmerican": 0,
-      "national": null,
+      "national": 0,
       "bowl": null,
       "allConference": null,
-      "weekly": null
+      "weekly": null,
+      "verification": {
+        "national": "source checked; claimed titles across divisions",
+        "bowl": "pending",
+        "conference": "prior import not independently verified",
+        "heisman": "prior import not independently verified",
+        "allAmerican": "prior import not independently verified"
+      }
     }
   }
 }
