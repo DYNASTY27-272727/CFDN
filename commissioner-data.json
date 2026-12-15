@@ -3,5 +3,32 @@
   "gotw": [],
   "playoffs": [],
   "awards": [],
-  "media": []
+  "media": [],
+  "rulebook": [
+    {
+      "title": "Gameplay settings",
+      "body": "Pending commissioner approval: difficulty, quarter length, sliders and gameplay restrictions."
+    },
+    {
+      "title": "Weekly advances",
+      "body": "Pending commissioner approval: advance schedule, scheduling deadlines and missed games."
+    },
+    {
+      "title": "Sportsmanship",
+      "body": "Proposed: treat members respectfully and report disputes to the commissioner."
+    },
+    {
+      "title": "Recruiting and transfers",
+      "body": "Pending commissioner approval: recruiting restrictions and transfer rules."
+    },
+    {
+      "title": "Graphics and media",
+      "body": "Public submissions require commissioner approval. Inappropriate content may be removed."
+    },
+    {
+      "title": "Penalties and appeals",
+      "body": "Pending commissioner approval: warnings, penalties, removal and appeal procedures."
+    }
+  ],
+  "announcements": []
 }
