@@ -1,0 +1,32 @@
+-- Run supabase-setup.sql first. Run this migration as project owner.
+begin;
+create or replace function public.cfdn_is_commissioner() returns boolean language sql stable security definer set search_path=public as $$select exists(select 1 from public.cfdn_commissioners where user_id=auth.uid())$$;
+revoke all on function public.cfdn_is_commissioner() from public;
+grant execute on function public.cfdn_is_commissioner() to authenticated;
+create table if not exists public.cfdn_members(user_id uuid primary key references auth.users(id) on delete cascade, username text not null unique, team text not null unique, career jsonb not null default '[]');
+create table if not exists public.cfdn_submissions(id uuid primary key default gen_random_uuid(), author uuid not null default auth.uid() references auth.users(id), kind text not null check(kind in ('score','stats','screenshot','schedule','graphic')), season integer not null check(season>=2027), week integer not null check(week>=0), opponent uuid references public.cfdn_members(user_id), payload jsonb not null, status text not null default 'pending' check(status in ('pending','approved','rejected')), confirmed boolean not null default false, created_at timestamptz not null default now());
+create table if not exists public.cfdn_activity(id bigint generated always as identity primary key, actor uuid, action text not null, submission uuid, created_at timestamptz default now());
+alter table public.cfdn_members enable row level security;
+alter table public.cfdn_submissions enable row level security;
+alter table public.cfdn_activity enable row level security;
+revoke all on public.cfdn_members,public.cfdn_submissions,public.cfdn_activity from anon,authenticated;
+grant select on public.cfdn_members,public.cfdn_submissions to anon,authenticated;
+grant select on public.cfdn_activity to authenticated;
+grant insert,update,delete on public.cfdn_members to authenticated;
+grant insert on public.cfdn_submissions to authenticated;
+create policy member_read on public.cfdn_members for select using(true);
+create policy member_admin on public.cfdn_members for all to authenticated using(public.cfdn_is_commissioner()) with check(public.cfdn_is_commissioner());
+create policy submission_public on public.cfdn_submissions for select using(status='approved');
+create policy submission_private on public.cfdn_submissions for select to authenticated using(author=auth.uid() or opponent=auth.uid() or public.cfdn_is_commissioner());
+create policy submission_insert on public.cfdn_submissions for insert to authenticated with check(author=auth.uid() and status='pending' and not confirmed and exists(select 1 from public.cfdn_members where user_id=auth.uid()) and (kind<>'score' or (opponent is not null and opponent<>auth.uid())));
+create policy activity_admin on public.cfdn_activity for select to authenticated using(public.cfdn_is_commissioner());
+create or replace function public.cfdn_review(p_id uuid,p_action text) returns void language plpgsql security definer set search_path=public as $$declare r public.cfdn_submissions; begin select * into r from public.cfdn_submissions where id=p_id for update; if not found then raise exception 'Not found'; end if; if p_action='confirm' and r.opponent=auth.uid() and r.kind='score' and r.status='pending' then update public.cfdn_submissions set confirmed=true where id=p_id; elsif p_action in ('approved','rejected') and public.cfdn_is_commissioner() then update public.cfdn_submissions set status=p_action where id=p_id; else raise exception 'Not authorized'; end if; insert into public.cfdn_activity(actor,action,submission) values(auth.uid(),p_action,p_id); end$$;
+revoke all on function public.cfdn_review(uuid,text) from public;
+grant execute on function public.cfdn_review(uuid,text) to authenticated;
+create or replace function public.cfdn_log_submission() returns trigger language plpgsql security definer set search_path=public as $$begin insert into public.cfdn_activity(actor,action,submission) values(new.author,'submitted '||new.kind,new.id);return new;end$$;
+create trigger cfdn_submission_log after insert on public.cfdn_submissions for each row execute function public.cfdn_log_submission();
+-- Private screenshot bucket; only owner and commissioner can read.
+insert into storage.buckets(id,name,public,file_size_limit,allowed_mime_types) values('cfdn-evidence','cfdn-evidence',false,5242880,array['image/png','image/jpeg','image/webp']) on conflict(id) do nothing;
+create policy evidence_upload on storage.objects for insert to authenticated with check(bucket_id='cfdn-evidence' and (storage.foldername(name))[1]=auth.uid()::text and exists(select 1 from public.cfdn_members where user_id=auth.uid()));
+create policy evidence_read on storage.objects for select to authenticated using(bucket_id='cfdn-evidence' and ((storage.foldername(name))[1]=auth.uid()::text or public.cfdn_is_commissioner()));
+commit;
