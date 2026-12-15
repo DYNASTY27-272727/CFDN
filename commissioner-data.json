@@ -6,28 +6,28 @@
   "media": [],
   "rulebook": [
     {
-      "title": "Gameplay settings",
-      "body": "Pending commissioner approval: difficulty, quarter length, sliders and gameplay restrictions."
+      "title": "One attempt per game",
+      "body": "Each game may only be played once. If you disconnect, lag out, or experience another technical issue, send photographic proof to the group chat. The commissioner will determine whether a replay is granted. Failure to provide proof will result in a forced loss for that game or a future game."
     },
     {
-      "title": "Weekly advances",
-      "body": "Pending commissioner approval: advance schedule, scheduling deadlines and missed games."
+      "title": "AC Rule — Chew Clock",
+      "body": "Chew Clock may only be used during the fourth quarter or during the final two minutes before halftime."
     },
     {
-      "title": "Sportsmanship",
-      "body": "Proposed: treat members respectfully and report disputes to the commissioner."
+      "title": "Onside kicks",
+      "body": "Before the fourth quarter, onside kicks are only allowed when trailing by 14 or more points. Starting in the fourth quarter, onside kicks are allowed regardless of the score."
     },
     {
-      "title": "Recruiting and transfers",
-      "body": "Pending commissioner approval: recruiting restrictions and transfer rules."
+      "title": "Simulation and advance times",
+      "body": "All simulation and advance times are at the discretion of the commissioner."
     },
     {
-      "title": "Graphics and media",
-      "body": "Public submissions require commissioner approval. Inappropriate content may be removed."
+      "title": "Scheduling and forced losses",
+      "body": "If you are available to play your game but your opponent is unavailable, your opponent will receive a forced loss and you will receive the win."
     },
     {
-      "title": "Penalties and appeals",
-      "body": "Pending commissioner approval: warnings, penalties, removal and appeal procedures."
+      "title": "Late joiners",
+      "body": "No new members may join during the season. New members may join during the offseason."
     }
   ],
   "announcements": []
