@@ -1,0 +1,29 @@
+html[data-theme="dark"]{color-scheme:dark;--canvas:#0b111b;--surface:#151f2d;--ink:#f0f4fa;--sub:#b2c0d2;--line:#354357;--link:#9cc9ff;background:var(--canvas)}
+html[data-theme="dark"] body{background:var(--canvas)!important;color:var(--ink)!important}
+html[data-theme="dark"].hq-embedded,html[data-theme="dark"].hq-embedded body{background:transparent!important}
+html[data-theme="dark"] :is(main,form,label,fieldset,legend){color:var(--ink)}
+html[data-theme="dark"] :is(.card,.conference,.network-column,main>section,main article,#view,table,#results li,dialog){background:var(--surface);color:var(--ink);border-color:var(--line)}
+html[data-theme="dark"] :is(h1,h2,h3,h4,.metric){color:var(--ink)}
+html[data-theme="dark"] :is(.muted,small,caption){color:var(--sub)}
+html[data-theme="dark"] a{color:var(--link)}
+html[data-theme="dark"] :is(input,select,textarea,option){background:#101925!important;color:var(--ink)!important;border:1px solid var(--line)}
+html[data-theme="dark"] :is(input,textarea)::placeholder{color:#a0aec0;opacity:1}
+html[data-theme="dark"] button{background:#28374b;color:var(--ink);border:1px solid #46566d}
+html[data-theme="dark"] button:hover{background:#394d65}
+html[data-theme="dark"] :is(.primary,#themeToggle,.hero button){background:var(--member-accent,#ffcc00);color:var(--member-on-accent,#101925)}
+html[data-theme="dark"] :is(td,th){border-color:var(--line);color:var(--ink)}
+html[data-theme="dark"] th{background:#223146}
+html[data-theme="dark"] tr:nth-child(even) td{background:#ffffff04}
+html[data-theme="dark"] :is(.notice,#syncStatus){background:#332a19;color:#ffe4a3;border-color:#78613b}
+html[data-theme="dark"] :is(pre,code){background:#101925;color:#e1e9f4;overflow-wrap:anywhere}
+html[data-theme="dark"] :is(header,footer,nav,#scoreTicker) a,html[data-theme="dark"] nav summary{color:var(--member-on-primary,#fff)}
+html[data-theme="dark"] nav .navgroup>div{background:#172536;border-color:#46566d}
+html[data-theme="dark"] :is(.hero,.school-hero,.profile-banner,.premium-page>h1) :is(h1,h2,h3,p),html[data-theme="dark"] .cfp-team a{color:#fff}
+html[data-theme="dark"] .cfp-bracket :is(h3,.cfp-bowl){color:#e5c46b}
+html[data-theme="dark"] #view.trophy-room{background:radial-gradient(ellipse at 50% 0%,#bba17c55,transparent 45%),repeating-linear-gradient(90deg,#241710 0px,#39271c 3px,#2b1c14 90px,#160e09 94px);color:#f5e9d5;border-color:#63452b}
+html[data-theme="dark"] .trophy-room :is(table,td){background:#211b17;color:#f5e9d5;border-color:#654b34}
+html[data-theme="dark"] .trophy-room th{background:var(--room-primary);color:var(--room-ink,#fff)}
+html[data-theme="dark"] .trophy-room a{color:#f3d397}
+html[data-theme="dark"] .trophy-room .room-hero h2{color:white}
+html[data-theme="dark"] .trophy-room .room-award strong{color:#f5d28a}
+html[data-theme="dark"] :focus-visible{outline:2px solid #9cc9ff;outline-offset:3px}
