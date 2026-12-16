@@ -31,19 +31,31 @@ for year in []:
                         if raw.startswith(b'\x89PNG\r\n\x1a\n'):
                             path.write_bytes(raw);print(name);break
                     except Exception as e: print(name,e)
-# Fallback: use exact bowl-name matches from Wikimedia page lead images.
-for name in names:
-    path=out/(re.sub('[^a-z0-9]+','-',name.lower())+'.png')
-    if path.exists(): continue
-    time.sleep(5)
+# Batch metadata to avoid per-page API rate limits.
+import urllib.parse
+aliases={'Camellia Bowl':'Salute to Veterans Bowl','LA Bowl':'LA Bowl','Frisco Bowl':'Frisco Bowl'}
+missing=[n for n in names if not (out/(re.sub('[^a-z0-9]+','-',n.lower())+'.png')).exists()]
+for offset in range(0,len(missing),8):
+    batch=missing[offset:offset+8]
     try:
-        import urllib.parse
-        query=urllib.parse.urlencode({'action':'query','titles':name,'redirects':1,'prop':'pageimages','piprop':'original','pilicense':'any','format':'json'})
-        data=json.loads(get('https://en.wikipedia.org/w/api.php?'+query))
-        for page in data['query']['pages'].values():
-            url=page.get('original',{}).get('source','')
-            if 'logo' not in urllib.parse.unquote(url).lower(): continue
-            raw=get(url)
-            im=Image.open(io.BytesIO(raw)).convert('RGBA');im.thumbnail((500,500));im.save(path);print(name,'Wikipedia logo')
-    except Exception as e: print(name,e)
-print('Downloaded',len(list(out.glob('*.png'))),'of',len(names))
+        q=urllib.parse.urlencode({'action':'query','titles':'|'.join(batch),'redirects':1,'prop':'pageimages','piprop':'thumbnail|name','pithumbsize':400,'pilicense':'any','format':'json'})
+        data=json.loads(get('https://en.wikipedia.org/w/api.php?'+q))['query']
+        redirects={v['from']:v['to'] for v in data.get('normalized',[])+data.get('redirects',[])}
+        pages={p['title']:p for p in data['pages'].values()}
+        for name in batch:
+            title=name
+            for _ in range(5): title=redirects.get(title,title)
+            page=pages.get(title,{})
+            url=page.get('thumbnail',{}).get('source','')
+            if not url or 'logo' not in page.get('pageimage','').lower(): continue
+            try:
+                raw=get(url)
+                im=Image.open(io.BytesIO(raw)).convert('RGBA')
+                im.thumbnail((500,500))
+                im.save(out/(re.sub('[^a-z0-9]+','-',name.lower())+'.png'))
+                print(name,flush=True)
+            except Exception as e: print(name,e,flush=True)
+            time.sleep(3)
+    except Exception as e: print(batch,e,flush=True)
+    time.sleep(10)
+print('Downloaded',len(list(out.glob('*.png'))),'of',len(names),flush=True)
