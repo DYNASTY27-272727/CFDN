@@ -31,5 +31,6 @@
     }
   ],
   "announcements": [],
-  "hall": []
+  "hall": [],
+  "currentWeek": 0
 }
