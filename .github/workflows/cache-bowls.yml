@@ -12,6 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - run: pip install pillow
       - run: python scripts/cache-bowls.py
       - run: |
           git config user.name "CFDN assets"
